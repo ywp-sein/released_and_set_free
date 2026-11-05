@@ -33,3 +33,4 @@ These are some writings about pondering.
 - [Serving](29-serving.md)
 - [When Fear No Longer Rules](30-when-fear-no-longer-rules.md)
 - [Between the Absolute and the Relative](31-between-the-absolute-and-the-relative.md)
+- [How Does God Speak?](32-how-does-god-speaks.md)
