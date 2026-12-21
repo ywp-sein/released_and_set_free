@@ -14,3 +14,4 @@ These are some writings about poem.
 - [Presence and Absence](10-presence-and-absence.md)
 - [Flame of Joy](11-flame-of-joy.md)
 - [From Pride to Peace](12-from-pride-to-peace.md)
+- [The Confidence I Have](13-the-confidence-i-have.md)

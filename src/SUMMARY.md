@@ -55,6 +55,7 @@
     - [Presence and Absence](poem/10-presence-and-absence.md)
     - [Flame of Joy](poem/11-flame-of-joy.md)
     - [From Pride to Peace](poem/12-from-pride-to-peace.md)
+    - [The Confidence I Have](poem/13-the-confidence-i-have.md)
 - [Parables](parables/README.md)
     - [Good Actor](parables/01-good-actor.md)
     - [Copied Homework](parables/02-copied-homework.md)
