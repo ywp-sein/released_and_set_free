@@ -11,3 +11,5 @@ In Berlin, walking with a local church and journeying alongside several Christia
     - [Prayers for SEiN](https://www.sein-live.com/prayers)
     - [Awaken Conscience](https://sein-live.com/missions/awaken-conscience)
     - [Ending Homelessness](https://sein-live.com/missions/homelessness/)
+- [Berlin Media](https://ywp-sein.github.io/berlin_media/index.html)
+    - A media platform to share testimonies, stories, and reflections on faith, life around Berlin.
