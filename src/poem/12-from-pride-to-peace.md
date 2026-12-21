@@ -18,4 +18,7 @@ Scripture Inspiration:<br>
 Psalm 116, 1 Thessalonians 5:16-28, Romans 15:13
 
 Note: Love the last verse in the sermon today.
+
 ---
+
+[Back to top](#)

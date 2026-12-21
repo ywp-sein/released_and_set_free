@@ -111,3 +111,7 @@ Rather than allowing our experiences, or lack of experiences, to limit our under
 For me, hearing God's voice is not about counting how many times He speaks. It is about living in a relationship with my Heavenly Father.
 
 Because this is my Father's world, and **I want to recognize His voice everywhere, experience His goodness in everything, and grow in the peace that comes from knowing Him so that my joy may be complete.**
+
+---
+
+[Back to top](#)

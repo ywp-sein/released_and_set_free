@@ -113,3 +113,7 @@ And perhaps eternity is the fulfillment of the relative in the Absolute: the fin
 Inspiration:<br>
 Proverbs 8, Romans 12:1-2, <br>
 Me watching lots of element spectrum at work place.
+
+---
+
+[Back to top](#)
