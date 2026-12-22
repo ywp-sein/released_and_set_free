@@ -42,39 +42,67 @@ And this is where the mystery of divine revelation becomes so profound.
 
 **Rather than humanity defining God through its own conceptual structures, God reveals Himself to humanity.**
 
-As Paul writes in Colossians:
-
-*Who is the image of the invisible God, the firstborn of every creature:*
-
-*For by him were all things created, that are in heaven, and that are in earth, visible and invisible, whether they be thrones, or dominions, or principalities, or powers: all things were created by him, and for him:*
-
-*And he is before all things, and by him all things consist.*
-
-— Colossians 1:15–17
+As Paul writes in Colossians 1:15–17, Christ is the image of the invisible God. Everything in heaven and on earth, whether visible or invisible, was created through Him and for Him.
 
 ## Knowing God Himself
 
-This is why I believe that the greatest theologian is not necessarily the one with the highest academic degree, the most extensive training, the greatest experience, or the largest accumulation of theological knowledge, but the one who continually abides in the presence of God.
+This is why I believe that the greatest theologian is not necessarily the one with the highest academic degree, the most extensive training, the greatest experience, or the largest accumulation of information concerning Scripture, theological doctrines, and matters relating to God, but the one who continually abides in the presence of God.
 
 **For what is the ultimate purpose of theology, if not to know God Himself—to know Him personally, as the One with whom we live in communion?**
 
-There is a profound difference between possessing knowledge about God and knowing God Himself. One may spend an entire lifetime studying the nature of God and yet remain a stranger to His presence.
+There is a profound difference between accumulating information about God and possessing the true knowledge of God. Information about God can serve as a means through which we come to know Him, but it should never be mistaken for knowing Him personally.
 
-Interestingly, even the title *theologian* is not a term we find in Scripture. Instead, we encounter expressions such as a child of God, a man of God, a disciple of Christ, or simply a Christian—a follower of Jesus Christ.
+One may spend an entire lifetime studying Scripture and theological doctrines and yet remain a stranger to His presence.
 
-What strikes me is that all these expressions point toward a relationship with God. They describe not how much a person knows about Him, but who that person is in relation to Him, to whom they belong, and whom they follow.
+We see this in the encounters between Jesus and the religious authorities of His time. The Pharisees were devoted to the study of Scripture and the observance of religious traditions. Yet familiarity with Scripture did not guarantee that they recognized the very One to whom Scripture testified.
+
+Jesus confronted those who diligently studied the Scriptures in the belief that they contained eternal life, yet refused to come to the very One to whom those Scriptures testified.
+
+*Yet you refuse to come to me to have life.* John 5:39–40
+
+Even among those who claimed God as their Father, Jesus confronted some with these sobering words:
+
+*You belong to your father, the devil.* John 8:44
+
+The accumulation of scriptural information, religious discipline, and outward righteousness does not, in itself, establish a genuine relationship with God.
+
+And this extends beyond intellectual attainment and religious observance. Even extraordinary spiritual accomplishments are not necessarily evidence of an intimate relationship with Him.
+
+In Matthew 7:21–23, Jesus warns that not everyone who calls Him Lord will enter the kingdom of heaven, but those who do the will of His Father. Many will claim to have prophesied, driven out demons, and performed miracles in His name.
+
+Yet the Lord's response is sobering:
+
+*I never knew you. Away from me, you evildoers!* — Matthew 7:23
+
+What is striking is that these people appeal to the extraordinary things they claim to have accomplished in His name. Yet the Lord's response is not a discussion of their accomplishments, but a declaration concerning their relationship with Him:
+
+**I never knew you.**
+
+Neither the accumulation of religious information nor the performance of extraordinary works can substitute for knowing God, being known by Him, and living in obedience to His will.
+
+Interestingly, even the title *theologian* is not a term we find in Scripture. Instead, we encounter expressions such as a child of God, a man of God, a disciple of Christ, or simply a **Christian—a follower of Jesus Christ**.
+
+What strikes me is that all these expressions point toward a relationship with God. They describe not how much information a person possesses about Him, but who that person is in relation to Him, to whom they belong, and whom they follow.
 
 Their emphasis is not on intellectual attainment, but on relationship, belonging, devotion, and communion.
 
-The essence of knowing God is not found in the accumulation of knowledge about Him, but in the depth of our relationship with Him.
+The true knowledge of God is inseparable from our relationship with Him.
 
-The highest attainment of theology is not to become someone who can explain God, but to become someone who knows Him, loves Him, and whose life increasingly reflects His nature. And in its simplest and most intimate expression, it is to talk to Him continually, to share every aspect of our lives with Him, and to remain in communion with Him throughout the ordinary moments of our existence.
+Paul himself prays that we may live in a manner worthy of the Lord, pleasing Him, bearing fruit in every good work, and growing in the knowledge of God.(Colossians 1:10)
 
-*Pray without ceasing.* — 1 Thessalonians 5:17
+The highest attainment of theology is not to become someone who can explain God, but to become someone who knows Him, loves Him, and whose life increasingly reflects His nature because of that relationship. And in its simplest and most intimate expression, it is to talk to Him continually, to share every aspect of our lives with Him, and to remain in communion with Him throughout the ordinary moments of our existence. Simply put, it is to pray without ceasing.
 
 ## What It Means to Pray in His Name
 
-This is also why praying in His name carries such profound significance. Scripture tells us that when we ask according to His will, He hears us. Praying in His name, therefore, is not merely a matter of uttering certain words, but of aligning ourselves with the One whose name we invoke.
+This is also why praying in His name carries such profound significance.
+
+The words of Jesus in Matthew are particularly striking because those people repeatedly claimed to have acted in His name. Yet the very One whose name they invoked declared that He never knew them.
+
+This reveals a profound distinction between invoking His name and truly acting in His name.
+
+Scripture assures us that we can approach God with confidence, knowing that He hears us when we ask according to His will.(1 John 5:14)
+
+Praying in His name, therefore, is not merely a matter of uttering certain words, but of aligning ourselves with the One whose name we invoke.
 
 We may pronounce His name and yet possess only the outward shell of what it means, while missing its true essence.
 
@@ -82,7 +110,7 @@ But what does it actually mean to pray in His name? How do we understand it inte
 
 The intellectual understanding begins with what Jesus taught us:
 
-*Seek first the kingdom of God and His righteousness, and all these things will be added to you.*
+*But seek first his kingdom and his righteousness, and all these things will be given to you as well.* Matthew 6:33
 
 It is a reorientation of our desires, our priorities, and our will toward His.
 
@@ -100,13 +128,11 @@ And this is where the mystery of Christ becomes even more profound.
 
 Jesus Christ is not merely someone who successfully manifested God's will in reality. He is the Word made flesh, the perfect revelation of the invisible God within the visible world. In Him, divine will and embodied obedience are in perfect harmony.
 
-*For it pleased the Father that in him should all fulness dwell.*
-
-— Colossians 1:19
+*For God was pleased to have all his fullness dwell in him.* Colossians 1:19
 
 In Christ, we encounter not a human conceptualization of God, but God's revelation of Himself to humanity. The invisible is made known to the visible, not through humanity's intellectual attainment, but through God's own initiative.
 
-We attempt to define truth so that it may fit within our understanding, just as we attempt to shape reality so that it may conform to our will. Yet Christ calls us toward the opposite movement: that our understanding may be conformed by His truth, and our will may surrender to His.
+We attempt to define truth so that it may fit within our understanding, just as we attempt to shape reality so that it may conform to our will. Yet Christ calls us toward the opposite movement: that our understanding may be transformed by His truth, and our will may surrender to His.
 
 The deepest meaning of praying in His name is not to bring our own will into reality through His power, but to surrender ourselves so that His will may become manifest through us.
 
