@@ -36,3 +36,4 @@ These are some writings about pondering.
 - [How Does God Speak?](32-how-does-god-speaks.md)
 - [Church Spiritual Bankruptcy](33-church-spiritual-bankruptcy.md)
 - [It Is Better to Hear the Rebuke of the Wise, than for a Man to Hear the Song of Fools](34-it-is-better-to-hear-the-rebuke-of-the-wise.md)
+- [The True Essence of His Name](35-the-true-essence-of-his-name.md)
