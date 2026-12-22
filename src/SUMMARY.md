@@ -40,6 +40,7 @@
     - [Between the Absolute and the Relative](pondering/31-between-the-absolute-and-the-relative.md)
     - [How Does God Speak?](pondering/32-how-does-god-speaks.md)
     - [Church Spiritual Bankruptcy](pondering/33-church-spiritual-bankruptcy.md)
+    - [It Is Better to Hear the Rebuke of the Wise, than for a Man to Hear the Song of Fools](pondering/34-it-is-better-to-hear-the-rebuke-of-the-wise.md)
 - [Practice](practice/README.md)
     - [Every Good Thought is from Him](practice/01-every-good-thought-is-from-him.md)
     - [Equality in Practice I : Through Exposing Greed](practice/02-equality-in-practice-1.md)
