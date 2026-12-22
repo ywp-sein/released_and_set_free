@@ -39,6 +39,7 @@
     - [When Fear No Longer Rules](pondering/30-when-fear-no-longer-rules.md)
     - [Between the Absolute and the Relative](pondering/31-between-the-absolute-and-the-relative.md)
     - [How Does God Speak?](pondering/32-how-does-god-speaks.md)
+    - [Church Spiritual Bankruptcy](pondering/33-church-spiritual-bankruptcy.md)
 - [Practice](practice/README.md)
     - [Every Good Thought is from Him](practice/01-every-good-thought-is-from-him.md)
     - [Equality in Practice I : Through Exposing Greed](practice/02-equality-in-practice-1.md)
