@@ -59,6 +59,7 @@
     - [Flame of Joy](poem/11-flame-of-joy.md)
     - [From Pride to Peace](poem/12-from-pride-to-peace.md)
     - [The Confidence I Have](poem/13-the-confidence-i-have.md)
+    - [What could be more joyful?](poem/14-what-could-be-more-joyful.md)
 - [Parables](parables/README.md)
     - [Good Actor](parables/01-good-actor.md)
     - [Copied Homework](parables/02-copied-homework.md)
